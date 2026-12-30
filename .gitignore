@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/
+*.log
+*.db
+.pytest_cache/
+moderator.json
+state.json
+*.tmp
+*.broken
